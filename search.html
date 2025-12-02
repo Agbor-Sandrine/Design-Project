@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Filter App</title>
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header class="header">
+            <h1>🔍 Search Filter</h1>
+            <p>Search and filter through our product collection</p>
+        </header>
+
+        
+        <div class="search-controls">
+        
+            <div class="search-bar">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search products..."
+                >
+                <button class="clear-btn" id="clearBtn">✕</button>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <select id="categoryFilter" class="filter-select">
+                    <option value="">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="clothing">Clothing</option>
+                    <option value="books">Books</option>
+                    <option value="home">Home</option>
+                </select>
+
+                <select id="priceFilter" class="filter-select">
+                    <option value="">All Prices</option>
+                    <option value="0-25">$0 - $25</option>
+                    <option value="25-50">$25 - $50</option>
+                    <option value="50-100">$50 - $100</option>
+                    <option value="100+">$100+</option>
+                </select>
+
+                <button class="reset-btn" id="resetBtn">Reset</button>
+            </div>
+        </div>
+
+        <div class="results-info">
+            <span id="resultsCount">0</span> products found
+        </div>
+
+        
+        <div class="products-container">
+            <div class="products-grid" id="productsGrid">
+                
+            </div>
+
+        
+            <div class="no-results" id="noResults" style="display: none;">
+                <h3>No products found</h3>
+                <p>Try adjusting your search or filters</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="search.js"></script>
+</body>
+</html>
